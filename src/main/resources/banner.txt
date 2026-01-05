@@ -1,0 +1,10 @@
+${AnsiColor.BRIGHT_BLUE}
+
+${AnsiColor.BRIGHT_BLUE}                                     ,--.         ,--.             ${AnsiColor.DEFAULT}
+${AnsiColor.CYAN},--.--. ,---.  ,---.  ,---. ,--.--.,-'  '-. ,---. `--',--.--. ,---.${AnsiColor.DEFAULT}
+${AnsiColor.CYAN}|  .--'| .-. :| .-. || .-. :|  .--''-.  .-'| .-. |,--.|  .--'| .-. :${AnsiColor.DEFAULT}
+${AnsiColor.CYAN}|  |   \   --.| '-' '\   --.|  |     |  |  ' '-' '|  ||  |   \   --.${AnsiColor.DEFAULT}
+${AnsiColor.GREEN}`--'    `----'|  |-'  `----'`--'     `--'   `---' `--'`--'    `----'${AnsiColor.DEFAULT}
+${AnsiColor.GREEN}              `--'                                                 ${AnsiColor.DEFAULT}
+${AnsiColor.BRIGHT_GREEN}:: Repertoire ::        (v1.0${application.version})${AnsiColor.DEFAULT}
+:: Spring Boot: ${spring-boot.version}

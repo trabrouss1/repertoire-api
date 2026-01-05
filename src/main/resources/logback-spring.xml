@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+
+    <!--
+      LOG_PATH / LOG_FILE_NAME pilotables via Spring:
+      - logging.file.path (Spring Boot)
+      - spring.application.name
+      Avec fallback si non configuré.
+    -->
+    <springProperty scope="context" name="LOG_PATH" source="logging.file.path" defaultValue="logs"/>
+    <springProperty scope="context" name="LOG_FILE_NAME" source="spring.application.name" defaultValue="repertoireapi"/>
+
+    <!-- Pattern personnalisé pour tous les logs -->
+    <property name="CONSOLE_LOG_PATTERN"
+              value="%clr(%d{yyyy-MM-dd HH:mm:ss.SSS}){faint} %clr(%5p) %clr(${PID:- }){magenta} %clr(---){faint} %clr([%15.15t]){faint} %clr(%-40.40logger{39}){cyan} %clr(:){faint} [%X{traceId:-}] %m%n%wEx"/>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${CONSOLE_LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Appender FILE (activé en prod/staging) -->
+    <springProfile name="prod,staging">
+        <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+            <file>${LOG_PATH}/${LOG_FILE_NAME}.log</file>
+            <encoder>
+                <pattern>${CONSOLE_LOG_PATTERN}</pattern>
+                <charset>UTF-8</charset>
+            </encoder>
+            <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+                <fileNamePattern>${LOG_PATH}/${LOG_FILE_NAME}-%d{yyyy-MM-dd}.%i.log.gz</fileNamePattern>
+                <maxFileSize>10MB</maxFileSize>
+                <maxHistory>30</maxHistory>
+                <totalSizeCap>3GB</totalSizeCap>
+                <cleanHistoryOnStart>true</cleanHistoryOnStart>
+            </rollingPolicy>
+        </appender>
+    </springProfile>
+
+    <!-- Dev/local: console -->
+    <springProfile name="!prod &amp; !staging">
+        <!-- Niveaux par défaut (override possible via application-*.yml: logging.level.*) -->
+        <springProperty scope="context" name="ROOT_LOG_LEVEL" source="logging.level.root" defaultValue="INFO"/>
+        <springProperty scope="context" name="APP_LOG_LEVEL" source="logging.level.ci.trabrouss.repertoireapi" defaultValue="DEBUG"/>
+        <springProperty scope="context" name="SPRING_LOG_LEVEL" source="logging.level.org.springframework" defaultValue="INFO"/>
+        <springProperty scope="context" name="HIBERNATE_LOG_LEVEL" source="logging.level.org.hibernate" defaultValue="INFO"/>
+        <springProperty scope="context" name="HIBERNATE_LOG_LEVEL" source="logging.level.org.hibernate" defaultValue="INFO"/>
+
+        <root level="${ROOT_LOG_LEVEL}">
+            <appender-ref ref="CONSOLE"/>
+        </root>
+        <logger name="ci.trabrouss.repertoireapi" level="${APP_LOG_LEVEL}"/>
+        <logger name="org.springframework" level="${SPRING_LOG_LEVEL}"/>
+        <logger name="org.hibernate" level="${HIBERNATE_LOG_LEVEL}"/>
+    </springProfile>
+
+    <!-- Prod/staging: rolling file (+ console si besoin container) -->
+    <springProfile name="prod,staging">
+        <!-- Niveaux par défaut (override possible via application-*.yml: logging.level.*) -->
+        <springProperty scope="context" name="ROOT_LOG_LEVEL" source="logging.level.root" defaultValue="INFO"/>
+        <springProperty scope="context" name="APP_LOG_LEVEL" source="logging.level.ci.trabrouss.repertoireapi" defaultValue="INFO"/>
+        <springProperty scope="context" name="SPRING_LOG_LEVEL" source="logging.level.org.springframework" defaultValue="WARN"/>
+        <springProperty scope="context" name="HIBERNATE_LOG_LEVEL" source="logging.level.org.hibernate" defaultValue="WARN"/>
+
+        <root level="${ROOT_LOG_LEVEL}">
+            <appender-ref ref="FILE"/>
+            <appender-ref ref="CONSOLE"/>
+        </root>
+        <logger name="ci.trabrouss.repertoireapi" level="${APP_LOG_LEVEL}"/>
+        <logger name="org.springframework" level="${SPRING_LOG_LEVEL}"/>
+        <logger name="org.hibernate" level="${HIBERNATE_LOG_LEVEL}"/>
+
+        <!-- Désactivation des logs health check -->
+        <logger name="org.springframework.boot.actuate.health.HealthEndpoint" level="OFF"/>
+    </springProfile>
+</configuration>

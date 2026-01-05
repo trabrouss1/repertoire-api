@@ -1,0 +1,46 @@
+server:
+  port: 8081
+
+spring:
+  jpa:
+    show-sql: false
+    generate-ddl: true
+    properties:
+      ddl-auto: validate
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/repertoire_db
+    username: root
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+springdoc:
+  swagger-ui:
+    tags-sorter: alpha
+    operations-sorter: method
+#    use-management-port: false
+
+minio:
+  url: http://localhost:9900
+  access-key: 4Q1VY40KGUMA8HTXU90M
+  secret-key: RergeImgB9pRbIwc9IcbITTVp0VcR+2O765qHGty
+  bucket: repertoire
+  repertoire-folder: /contact-images
+
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.springframework.transaction: DEBUG
+    ci.isi.markazmanagerms1: DEBUG
+    org.springframework.web: DEBUG
+
+
+application:
+  security:
+    jwt:
+      secret: bG9jYWwtc2VjcmV0LWtleS1tYXJrYXotbWFuYWdlci12MS0yMDI0LWxvY2FsLWVudmlyb25tZW50LXNlY3VyZS1qd3Qtc2lnbmluZy1zZWNyZXQta2V5LWRldmVsb3BtZW50
+      access-token-expiration: 3600000000
+      refresh-token-expiration: 86400000
+
+

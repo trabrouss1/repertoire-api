@@ -1,0 +1,63 @@
+spring:
+  application:
+    name: repertoire-api
+  profiles:
+    active: '@spring.profiles.active@'
+  mvc:
+    format:
+      date: yyyy-MM-dd
+      time: HH:mm:ss
+      date-time: yyyy-MM-dd HH:mm:ss
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    baseline-version: 0
+  web:
+    resources:
+      add-mappings: true
+  messages:
+    encoding: UTF-8
+    basename: i18n/messages
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+server:
+  servlet:
+    context-path: /api/v1
+
+logging:
+  aspect:
+    enable-service-logging: true
+    enable-controller-logging: true
+    enable-performance-logging: true
+    enable-full-stack-trace: false
+    slow-execution-threshold-ms: 1000
+    sensitive-fields:
+      - password
+      - token
+      - secret
+      - accessToken
+      - refreshToken
+      - email
+      - username
+      - Authorization
+      - apiKey
+      - jwt
+      - msisdn
+      - cardNumber
+      - userIdentifier
+      - phoneNumber
+
+springdoc:
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+    try-it-out-enabled: true
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+
