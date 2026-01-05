@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.advice;
+package ci.trabrouss.common.advice;
 
 import lombok.extern.slf4j.Slf4j;
 import org.hibernate.LazyInitializationException;

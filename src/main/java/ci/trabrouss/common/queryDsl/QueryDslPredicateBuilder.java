@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.queryDsl;
+package ci.trabrouss.common.queryDsl;
 
 import com.querydsl.core.BooleanBuilder;
 import com.querydsl.core.types.dsl.*;

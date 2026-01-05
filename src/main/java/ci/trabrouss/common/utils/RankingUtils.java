@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.utils;
+package ci.trabrouss.common.utils;
 
 import java.util.HashMap;
 import java.util.List;

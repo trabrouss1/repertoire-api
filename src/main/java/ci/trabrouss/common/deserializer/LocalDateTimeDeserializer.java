@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.deserializer;
+package ci.trabrouss.common.deserializer;
 
 import com.fasterxml.jackson.core.JsonParser;
 import com.fasterxml.jackson.databind.DeserializationContext;

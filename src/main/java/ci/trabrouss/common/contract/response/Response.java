@@ -1,6 +1,6 @@
-package ci.trabrouss.repertoire.common.contract.response;
+package ci.trabrouss.common.contract.response;
 
-import ci.trabrouss.repertoire.common.utils.PaginationUtil;
+import ci.trabrouss.common.utils.PaginationUtil;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.*;

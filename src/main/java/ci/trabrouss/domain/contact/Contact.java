@@ -1,6 +1,6 @@
-package ci.trabrouss.repertoire.domain.contact;
+package ci.trabrouss.domain.contact;
 
-import ci.trabrouss.repertoire.common.entities.BaseEntity;
+import ci.trabrouss.common.entities.BaseEntity;
 import jakarta.persistence.Entity;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -27,5 +27,5 @@ public class Contact extends BaseEntity {
     private String numero;
     private String image;
     private String entreprise;
-    private Date date_annniversaire;
+    private Date dateAnniversaire;
 }

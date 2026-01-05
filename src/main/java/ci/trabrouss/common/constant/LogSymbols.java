@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.constant;
+package ci.trabrouss.common.constant;
 
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;

@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.advice;
+package ci.trabrouss.common.advice;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.*;

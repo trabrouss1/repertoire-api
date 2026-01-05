@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.config;
+package ci.trabrouss.common.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

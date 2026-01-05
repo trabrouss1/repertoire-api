@@ -1,9 +1,9 @@
-package ci.trabrouss.repertoire.common.aspect;
+package ci.trabrouss.common.aspect;
 
-import ci.trabrouss.repertoire.common.advice.APIException;
-import ci.trabrouss.repertoire.common.constant.LogSymbols;
-import ci.trabrouss.repertoire.common.contract.response.ErrorCode;
-import ci.trabrouss.repertoire.common.contract.response.Response;
+import ci.trabrouss.common.advice.APIException;
+import ci.trabrouss.common.constant.LogSymbols;
+import ci.trabrouss.common.contract.response.ErrorCode;
+import ci.trabrouss.common.contract.response.Response;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.Builder;

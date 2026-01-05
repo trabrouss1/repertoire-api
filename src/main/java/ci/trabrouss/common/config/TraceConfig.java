@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.config;
+package ci.trabrouss.common.config;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

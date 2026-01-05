@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.contract.response;
+package ci.trabrouss.common.contract.response;
 
 import lombok.Getter;
 import org.springframework.http.HttpStatus;

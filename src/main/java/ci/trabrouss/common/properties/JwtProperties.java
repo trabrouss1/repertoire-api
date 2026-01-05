@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.properties;
+package ci.trabrouss.common.properties;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;

@@ -1,8 +1,8 @@
-package ci.trabrouss.repertoire.common.utils;
+package ci.trabrouss.common.utils;
 
-import ci.trabrouss.repertoire.common.contract.request.PaginationSortItemDTO;
-import ci.trabrouss.repertoire.common.contract.request.RequestBase;
-import ci.trabrouss.repertoire.common.contract.response.PageResponse;
+import ci.trabrouss.common.contract.response.PageResponse;
+import ci.trabrouss.common.contract.request.PaginationSortItemDTO;
+import ci.trabrouss.common.contract.request.RequestBase;
 import com.querydsl.core.types.Order;
 import com.querydsl.core.types.OrderSpecifier;
 import com.querydsl.core.types.dsl.EntityPathBase;

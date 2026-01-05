@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.config;
+package ci.trabrouss.common.config;
 
 import com.querydsl.jpa.impl.JPAQueryFactory;
 import jakarta.persistence.EntityManager;

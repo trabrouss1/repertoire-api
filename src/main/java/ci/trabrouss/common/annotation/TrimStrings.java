@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.annotation;
+package ci.trabrouss.common.annotation;
 
 
 import java.lang.annotation.ElementType;
