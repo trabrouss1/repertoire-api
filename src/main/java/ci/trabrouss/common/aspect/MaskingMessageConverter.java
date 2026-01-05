@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.aspect;
+package ci.trabrouss.common.aspect;
 
 import ch.qos.logback.classic.pattern.MessageConverter;
 import ch.qos.logback.classic.spi.ILoggingEvent;

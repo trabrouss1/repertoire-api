@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.aspect;
+package ci.trabrouss.common.aspect;
 
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;

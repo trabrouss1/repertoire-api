@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.utils;
+package ci.trabrouss.common.utils;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

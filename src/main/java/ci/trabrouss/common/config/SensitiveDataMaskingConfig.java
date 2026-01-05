@@ -1,7 +1,7 @@
-package ci.trabrouss.repertoire.common.config;
+package ci.trabrouss.common.config;
 
-import ci.trabrouss.repertoire.common.annotation.Sensitive;
-import ci.trabrouss.repertoire.common.serializer.SensitiveDataSerializer;
+import ci.trabrouss.common.annotation.Sensitive;
+import ci.trabrouss.common.serializer.SensitiveDataSerializer;
 import com.fasterxml.jackson.databind.*;
 import com.fasterxml.jackson.databind.module.SimpleModule;
 import com.fasterxml.jackson.databind.ser.BeanPropertyWriter;

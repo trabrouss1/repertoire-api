@@ -1,6 +1,6 @@
-package ci.trabrouss.repertoire.common.advice;
+package ci.trabrouss.common.advice;
 
-import ci.trabrouss.repertoire.common.contract.response.Response;
+import ci.trabrouss.common.contract.response.Response;
 import org.springframework.core.MethodParameter;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;

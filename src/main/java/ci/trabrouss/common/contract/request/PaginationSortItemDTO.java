@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.contract.request;
+package ci.trabrouss.common.contract.request;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

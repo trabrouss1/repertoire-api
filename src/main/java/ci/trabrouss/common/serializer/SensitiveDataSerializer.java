@@ -1,7 +1,7 @@
-package ci.trabrouss.repertoire.common.serializer;
+package ci.trabrouss.common.serializer;
 
-import ci.trabrouss.repertoire.common.annotation.Sensitive;
-import ci.trabrouss.repertoire.common.annotation.SensitiveType;
+import ci.trabrouss.common.annotation.Sensitive;
+import ci.trabrouss.common.annotation.SensitiveType;
 import com.fasterxml.jackson.core.JsonGenerator;
 import com.fasterxml.jackson.databind.BeanProperty;
 import com.fasterxml.jackson.databind.JsonSerializer;
@@ -12,7 +12,6 @@ import lombok.NoArgsConstructor;
 
 import java.io.IOException;
 
-import static ci.trabrouss.repertoire.common.annotation.SensitiveType.*;
 
 @NoArgsConstructor
 @AllArgsConstructor

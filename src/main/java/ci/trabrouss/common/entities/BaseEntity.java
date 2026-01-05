@@ -1,4 +1,4 @@
-package ci.trabrouss.repertoire.common.entities;
+package ci.trabrouss.common.entities;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
